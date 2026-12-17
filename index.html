@@ -9,12 +9,28 @@ body{font-family:Segoe UI,sans-serif;margin:0;background:#f4f7fb;color:#1f2937}
 header{background:linear-gradient(135deg,#1f4e79,#4a90e2);color:white;padding:80px 10%}
 section{padding:50px 10%}
 .card{background:white;padding:20px;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,.1);margin:15px 0}
+.charts{display:flex;flex-wrap:wrap;gap:20px}
+.charts img{flex:1 1 300px;min-width:0;max-width:100%;height:auto;object-fit:contain;align-self:flex-start} 
 </style>
 </head>
 <body>
 <header><h1>Berekt | Analytics Portfolio</h1><p>Data Analytics • Business Intelligence • Storytelling</p></header>
-<section><h2>About Me</h2><p>I am analytics professional with experience in business analytics, dashboarding, and data storytelling. Also, I have a passion for using data to uncover insights and support evidence-based decision-making. Through my Cleveland Cavaliers fan attendance analysis, I analyzed how factors such as team performance, opponent quality, star players, promotional events, and game scheduling imapct home game attendance. This project allowed me to apply exploratory data analysis, data visualization, and statistical techniques to identify patterns and relationships within sports data. Further than creating insights, I focused on interperting my findings into actionable business recommendations that could help improve fan engagement and ticket sales. I enjoy solving business problems with a data-driven mindset and using evidence rather than assumptions to guide decisions. My interests include business analytics, predictive modeling, dashboard development, and data storytelling. I am continually developing my technical and analytical skills to help organizations make informed decisions and create measurable value through effective use of data.</p></section>
-<section><h2>Projects</h2><div class='card'><h3>Cleveland Cavaliers Attendance Analysis</h3><p>Exploratory data analysis and regression modeling.</p></div><div></div>
+<section><h2>About Me</h2><p>I am an analytics professional with experience in business analytics, dashboarding, and data storytelling. Also, I have a passion for using data to uncover insights and support evidence-based decision-making. Through my Cleveland Cavaliers fan attendance analysis, I analyzed how factors such as team performance, opponent quality, star players, promotional events, and game scheduling imapct home game attendance. This project allowed me to apply exploratory data analysis, data visualization, and statistical techniques to identify patterns and relationships within sports data. Further than creating insights, I focused on interperting my findings into actionable business recommendations that could help improve fan engagement and ticket sales. I enjoy solving business problems with a data-driven mindset and using evidence rather than assumptions to guide decisions. My interests include business analytics, predictive modeling, dashboard development, and data storytelling. I am continually developing my technical and analytical skills to help organizations make informed decisions and create measurable value through effective use of data.</p></section>
+<section><h2>Capstone Story</h2><p>(Problem) Determining what drives fan attendance for Cleveland Cavalier Home games to increase ticket sales and fan engagement was the purpose of this project. I analyzed team performance, opponent quality, star players, promotional events, and game scheduling to see how much each factor impacts fan attendance. (Data Journey) I organized and cleaned historical attendance and Cleveland Cavalier Home game-related data from 2016-2026. I used Excel to handle missing values, remove duplicates, standardize dates and team names across different datasets. I also determined the day of the week for each Home game to create deeper insights. (Solution) I used Excel filters, formulas, and tables to clean and explore the data. I used both Excel and Tableau to create visualizations such as line charts, bar charts, and scatter plots. These techniques showed attendance trends and patterns within the data. I also used regression analysis to understand the relationships between attendance and the other factors that could have an influence. (Impact) My findings highlighted team success as being the factor that influenced fan attendance the most. I reccomended discounting tickets and distributing free merchandise during losing sesasons and low attendance periods to increase fan interest. In this era of NBA basketball, I suggesting strengethening the social media presence to create more awareness of quality opponents. Ultimately, the main focus should be on building a strong roster to compete at a high level and increase team success. These strategies can raise ticket sales, merchandise sales, and fan engagement in the future. </p></section>
+<section><h2>Projects</h2>
+  <div class="card">
+    <h3>Cleveland Cavaliers Attendance Analysis</h3>
+    <p>Exploratory data analysis and regression modeling.</p>
+    <div class="charts">
+      <img src="chart1.png" alt="Attendance 2016-2026">
+      <img src="chart2.png" alt="Attendance 2016-2026 (excluding 2020 and 2021 affected by COVID)">
+      <img src="chart3.png" alt="Attendance by Day of Week">
+      <img src="chart4.png" alt="Attendance vs Team Performance">
+      <img src="chart5.png" alt="Attendance by Quality Opponent">
+      <img src="chart6.png" alt="Arena Capacity Utilization">
+    </div>
+  </div>
+</section>
 <section><h2>Skills</h2><p>Tableau, Excel, Statistics</p></section>
 </body>
 </html>
